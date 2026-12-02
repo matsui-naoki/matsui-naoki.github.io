@@ -42,7 +42,8 @@ export default function LocaleNavigation() {
     <SiteNav
       homeHref={L}
       brand={ja ? '松井研究室' : 'Matsui Lab'}
-      sub={ja ? '菅野・鈴木・松井研｜東京科学大学' : 'Kanno–Suzuki–Matsui Lab, Institute of Science Tokyo'}
+      lab={ja ? '菅野・鈴木・松井研' : 'Kanno–Suzuki–Matsui Lab'}
+      org={ja ? '東京科学大学' : 'Institute of Science Tokyo'}
       items={items}
       langSwitch={
         <Link href={pathname} locale={ja ? 'en' : 'ja'} className="px-2 py-1 text-xs lg:text-sm font-semibold text-[#76b900] rounded border border-[#3a3a3a] hover:border-[#76b900] transition-colors whitespace-nowrap">

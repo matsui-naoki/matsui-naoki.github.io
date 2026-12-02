@@ -31,5 +31,5 @@ const ITEMS: NavItem[] = [
 ]
 
 export default function SimpleNavigation() {
-  return <SiteNav homeHref="/ja" brand="松井研究室" sub="菅野・鈴木・松井研｜東京科学大学" items={ITEMS} />
+  return <SiteNav homeHref="/ja" brand="松井研究室" lab="菅野・鈴木・松井研" org="東京科学大学" items={ITEMS} />
 }

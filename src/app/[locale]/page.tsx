@@ -13,6 +13,18 @@ import { SITE_URL } from '@/lib/seo'
 import { useTranslations, useLocale } from 'next-intl'
 
 type T2 = { ja: string; en: string }
+
+// Pinned highlights for the news section, ordered by impact rather than date (dates: online publication)
+const HIGHLIGHTS = [
+  { journal: 'Science', date: '2025.09', doi: '10.1126/science.adw1996',
+    text: { ja: 'ヒドリドイオン伝導性の固体電解質で、大容量・可逆なMg–H₂水素貯蔵デバイスを実現', en: 'High-capacity, reversible Mg–H₂ hydrogen storage with an H⁻-conducting solid electrolyte' } },
+  { journal: 'J. Am. Chem. Soc.', date: '2026.09', doi: '10.1021/jacs.6c00345',
+    text: { ja: '局所・大域トポロジーに基づくLi⁺伝導体のスクリーニング', en: 'Screening Li⁺ conductors by local and global topology' } },
+  { journal: 'J. Am. Chem. Soc.', date: '2025.06', doi: '10.1021/jacs.5c00856',
+    text: { ja: '局所配位環境に基づくLi⁺伝導体の探索', en: 'Exploring Li⁺ conductors from local coordination environments' } },
+  { journal: 'Chem. Mater.', date: '2025.06', doi: '10.1021/acs.chemmater.5c00772',
+    text: { ja: '多面体の連結を制御したフッ化物イオン伝導体 K₁₋ₓBaₓM₂F₇₊ₓ（M = Yb, Lu）', en: 'Tailoring polyhedral linkage in the fluoride-ion conductors K₁₋ₓBaₓM₂F₇₊ₓ (M = Yb, Lu)' } }
+]
 // Recent papers as a log (dates are publication months)
 const LOG = [
   { date: '2026.11', material: { ja: 'LiBS₂ の新規多形', en: 'New polymorph of LiBS₂' }, ion: 'Li⁺', journal: 'Electrochemistry (accepted)', doi: '10.5796/electrochemistry.26-74098' },
@@ -216,7 +228,23 @@ export default function Home() {
               <h2 className={`${h2} mb-5`}>{t('latestNewsTitle')}</h2>
               <Link href="/news" className={greenLink}>{ja ? 'ニュース一覧' : 'All news'}</Link>
             </div>
-            <ul className="lg:col-span-8 border-t border-[#262626]">
+            <div className="lg:col-span-8">
+              <h3 className="text-[0.9375rem] text-[#9a9a9a] mb-3">{ja ? 'ハイライト' : 'Highlights'}</h3>
+              <ul className="grid sm:grid-cols-2 gap-3 mb-10">
+                {HIGHLIGHTS.map((h) => (
+                  <li key={h.doi}>
+                    <a href={`https://doi.org/${h.doi}`} target="_blank" rel="noopener noreferrer" className="group flex flex-col h-full bg-[#1c1c1c] hover:bg-[#262626] rounded-[6px] p-5 border-l-4 border-[#76b900] transition-colors">
+                      <span className="flex items-baseline justify-between gap-3 mb-2">
+                        <span className="font-semibold text-[#76b900] italic">{h.journal}</span>
+                        <span className="tabular-nums text-[13px] text-[#9a9a9a]">{h.date}</span>
+                      </span>
+                      <span className="text-white leading-[1.6] group-hover:text-[#76b900] transition-colors"><Chem>{L(h.text)}</Chem></span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+              <h3 className="text-[0.9375rem] text-[#9a9a9a] mb-3">{ja ? '最新情報' : 'Latest'}</h3>
+            <ul className="border-t border-[#262626]">
               {newsData.map((n) => (
                 <li key={n.date + n.title} className="grid sm:grid-cols-[8.5rem_1fr] gap-x-6 gap-y-0.5 py-4 border-b border-[#262626]">
                   <time className="tabular-nums text-[0.9rem] text-[#9a9a9a]">{n.date}</time>
@@ -224,6 +252,7 @@ export default function Home() {
                 </li>
               ))}
             </ul>
+            </div>
           </div>
         </section>
 

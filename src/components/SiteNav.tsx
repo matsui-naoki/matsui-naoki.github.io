@@ -13,11 +13,12 @@ export type NavItem = NavLink | { label: string; children: NavLink[] }
 const top = 'text-[#cfcfcf] hover:text-[#76b900] transition-colors px-1.5 xl:px-2 py-1 rounded whitespace-nowrap'
 
 export default function SiteNav({
-  homeHref, brand, sub, items, langSwitch
+  homeHref, brand, lab, org, items, langSwitch
 }: {
   homeHref: string
   brand: string
-  sub: string
+  lab: string // always shown next to the brand
+  org: string // shown only when there is room
   items: NavItem[]
   langSwitch?: ReactNode
 }) {
@@ -28,7 +29,8 @@ export default function SiteNav({
         <div className="flex items-center justify-between gap-4">
           <NextLink href={homeHref} className="min-w-0 truncate text-[#ffffff] hover:text-[#76b900] transition-colors whitespace-nowrap">
             <span className="font-serif font-bold text-lg sm:text-xl tracking-[0.06em]">{brand}</span>
-            <span className="hidden sm:inline lg:hidden 2xl:inline ml-3 text-sm text-[#9a9a9a]">{sub}</span>
+            <span className="ml-2 sm:ml-3 text-xs sm:text-sm text-[#9a9a9a]">{lab}</span>
+            <span className="hidden 2xl:inline text-sm text-[#9a9a9a]">｜{org}</span>
           </NextLink>
 
           {/* Desktop */}
