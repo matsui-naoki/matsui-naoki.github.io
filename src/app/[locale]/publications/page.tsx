@@ -16,9 +16,23 @@ export default function PublicationsPage() {
     // 2026年
     {
       year: '2026',
+      title: 'Fluoride-Ion Conductivity of anti-α-AgI-type Pb₀.₆₆₇K₀.₃₃₃₋ₓRbₓF₁.₆₆₇',
+      authors: 'S. Itakura, Y. Park, K. Shimizu, K. Suzuki, R. Kanno, N. Matsui',
+      journal: 'Solid State Ionics, 449 (2027) 117373',
+      doi: '10.1016/j.ssi.2026.117373'
+    },
+    {
+      year: '2026',
+      title: 'Reversible Fluorination of a Ti₂O Anode with Suppressed Volume Change for All-Solid-State Fluoride-Ion Batteries',
+      authors: 'Y. Shimo, N. Matsui, S. Fujinami, K. Matsumoto, K. Noi, H. Miki, T. Tojigamori, T. Inoue, T. Abe, R. Kanno',
+      journal: 'J. Mater. Chem. A (2026), accepted manuscript',
+      doi: '10.1039/D6TA07798F'
+    },
+    {
+      year: '2026',
       title: 'Synthesis and Ionic Conductivity of a New Polymorph of LiBS₂',
       authors: 'Z. Zhu, N. Matsui, S. Kong, S. Hori, K. Nomoto, R. Kanno, K. Suzuki',
-      journal: 'Electrochemistry (2026), accepted / advance publication',
+      journal: 'Electrochemistry, 94(12) (2026) 123003',
       doi: '10.5796/electrochemistry.26-74098'
     },
     {

@@ -13,6 +13,50 @@ export default function NewsPage() {
 
   const allNews = locale === 'ja' ? [
     {
+      date: '2026.12.10',
+      title: 'M2板倉さんの筆頭論文がSolid State Ionicsに掲載',
+      desc: (
+        <span>
+          「Fluoride-Ion Conductivity of anti-α-AgI-type <Chem>Pb₀.₆₆₇K₀.₃₃₃₋ₓRbₓF₁.₆₆₇</Chem>」おめでとう!! 修士課程で3本目の論文です。
+          <a href="https://doi.org/10.1016/j.ssi.2026.117373" target="_blank" rel="noopener noreferrer" className="text-[#76b900] hover:text-[#8fd400] underline ml-1">
+            論文ページ
+          </a>
+        </span>
+      ),
+      category: 'RESEARCH'
+    },
+    {
+      date: '2026.12.03-04',
+      title: '水素科学技術連携研究会 後期研究会@尼崎に参加・講演',
+      desc: '「ヒドリドイオン伝導体の探索と電気化学水素吸蔵デバイスの開発」について講演しました。',
+      category: 'CONFERENCE'
+    },
+    {
+      date: '2026.11.30',
+      title: '修士中間発表会',
+      desc: 'M1の皆さん、お疲れ様でした!',
+      category: 'SEMINAR'
+    },
+    {
+      date: '2026.11.26',
+      title: '志茂さんの筆頭論文がJ. Mater. Chem. Aに掲載',
+      desc: (
+        <span>
+          「Reversible Fluorination of <Chem>Ti₂O</Chem> Anode with Suppressed Volume Change for All-Solid-State Fluoride-Ion Batteries」おめでとうございます!!
+          <a href="https://doi.org/10.1039/D6TA07798F" target="_blank" rel="noopener noreferrer" className="text-[#76b900] hover:text-[#8fd400] underline ml-1">
+            論文ページ
+          </a>
+        </span>
+      ),
+      category: 'RESEARCH'
+    },
+    {
+      date: '2026.11.24-26',
+      title: '第67回電池討論会@パシフィコ横浜に参加',
+      desc: '実行委員として運営に携わり、座長も務めました。',
+      category: 'CONFERENCE'
+    },
+    {
       date: '2026.11.19',
       title: 'D3 Zhuさんの筆頭論文がElectrochemistryにアクセプト',
       desc: (
@@ -551,6 +595,50 @@ export default function NewsPage() {
       category: 'AWARD'
     }
   ] : [
+    {
+      date: '2026.12.10',
+      title: 'First-author paper by M2 student Itakura published in Solid State Ionics',
+      desc: (
+        <span>
+          &quot;Fluoride-Ion Conductivity of anti-α-AgI-type <Chem>Pb₀.₆₆₇K₀.₃₃₃₋ₓRbₓF₁.₆₆₇</Chem>&quot; His third paper as a master&apos;s student. Congratulations!!
+          <a href="https://doi.org/10.1016/j.ssi.2026.117373" target="_blank" rel="noopener noreferrer" className="text-[#76b900] hover:text-[#8fd400] underline ml-1">
+            Article
+          </a>
+        </span>
+      ),
+      category: 'RESEARCH'
+    },
+    {
+      date: '2026.12.03-04',
+      title: 'Gave a talk at the Hydrogenomics Alliance Autumn Meeting @ Amagasaki',
+      desc: 'Talk: "Exploring hydride-ion conductors and developing electrochemical hydrogen storage devices".',
+      category: 'CONFERENCE'
+    },
+    {
+      date: '2026.11.30',
+      title: "Master's interim presentations",
+      desc: 'Great work, M1 students!',
+      category: 'SEMINAR'
+    },
+    {
+      date: '2026.11.26',
+      title: "Shimo's first-author paper published in J. Mater. Chem. A",
+      desc: (
+        <span>
+          &quot;Reversible Fluorination of <Chem>Ti₂O</Chem> Anode with Suppressed Volume Change for All-Solid-State Fluoride-Ion Batteries&quot; Congratulations!!
+          <a href="https://doi.org/10.1039/D6TA07798F" target="_blank" rel="noopener noreferrer" className="text-[#76b900] hover:text-[#8fd400] underline ml-1">
+            Article
+          </a>
+        </span>
+      ),
+      category: 'RESEARCH'
+    },
+    {
+      date: '2026.11.24-26',
+      title: 'Attended the 67th Battery Symposium in Japan @ Pacifico Yokohama',
+      desc: 'Served on the organizing committee and as a session chair.',
+      category: 'CONFERENCE'
+    },
     {
       date: '2026.11.19',
       title: "Zhu's First-Author Paper Accepted in Electrochemistry",

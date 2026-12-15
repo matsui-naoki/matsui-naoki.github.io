@@ -27,12 +27,12 @@ const HIGHLIGHTS = [
 ]
 // Recent papers as a log (dates are publication months)
 const LOG = [
-  { date: '2026.11', material: { ja: 'LiBS₂ の新規多形', en: 'New polymorph of LiBS₂' }, ion: 'Li⁺', journal: 'Electrochemistry (accepted)', doi: '10.5796/electrochemistry.26-74098' },
+  { date: '2026.12', material: 'Pb₀.₆₆₇K₀.₃₃₃₋ₓRbₓF₁.₆₆₇', ion: 'F⁻', journal: 'Solid State Ionics 449, 117373', doi: '10.1016/j.ssi.2026.117373' },
+  { date: '2026.12', material: { ja: 'LiBS₂ の新規多形', en: 'New polymorph of LiBS₂' }, ion: 'Li⁺', journal: 'Electrochemistry 94, 123003', doi: '10.5796/electrochemistry.26-74098' },
+  { date: '2026.11', material: { ja: 'Ti₂O 負極の可逆フッ素化', en: 'Reversible fluorination of Ti₂O anode' }, ion: 'F⁻', journal: 'J. Mater. Chem. A', doi: '10.1039/D6TA07798F' },
   { date: '2026.11', material: 'β‑PbSn₁₋ₓInₓF₄₊ₓ', ion: 'F⁻', journal: 'Electrochemistry 94, 117004', doi: '10.5796/electrochemistry.26-00082' },
   { date: '2026.09', material: { ja: 'Li⁺ 伝導体のトポロジー探索', en: 'Topology screening of Li⁺ conductors' }, ion: 'Li⁺', journal: 'J. Am. Chem. Soc. 148, 47703', doi: '10.1021/jacs.6c00345' },
-  { date: '2026.09', material: 'Na₁₁Sn₂PS₁₂ (Cl, Br)', ion: 'Na⁺', journal: 'ACS Appl. Energy Mater. 9, 12343', doi: '10.1021/acsaem.6c01715' },
-  { date: '2026.08', material: { ja: 'Bi 置換 PbSnF₄', en: 'Bi-substituted PbSnF₄' }, ion: 'F⁻', journal: 'Small Struct. 7, e70579', doi: '10.1002/sstr.70579' },
-  { date: '2026.03', material: 'Ba₂MgH₆', ion: 'H⁻', journal: 'J. Mater. Chem. A 14, 23180', doi: '10.1039/d5ta09966h' }
+  { date: '2026.09', material: 'Na₁₁Sn₂PS₁₂ (Cl, Br)', ion: 'Na⁺', journal: 'ACS Appl. Energy Mater. 9, 12343', doi: '10.1021/acsaem.6c01715' }
 ]
 
 export default function Home() {
@@ -65,17 +65,17 @@ export default function Home() {
 
 
   const newsData = ja ? [
-    { date: '2026.11.19', title: 'D3 Zhuさんの筆頭論文がElectrochemistryにアクセプト' },
-    { date: '2026.11.14-16', title: 'さきがけ「ゆらぎの理解と制御による材料革新」領域会議@東京に参加' },
-    { date: '2026.11.10', title: 'NIMS Awardsに参加' },
-    { date: '2026.11.06-08', title: 'Battery Forum@ソウル国立大学に参加' },
-    { date: '2026.11.06', title: 'M2板倉さんの筆頭論文がElectrochemistryに掲載（Editor\'s Choice）' }
+    { date: '2026.12.10', title: 'M2板倉さんの筆頭論文がSolid State Ionicsに掲載' },
+    { date: '2026.12.03-04', title: '水素科学技術連携研究会 後期研究会@尼崎に参加・講演' },
+    { date: '2026.11.30', title: '修士中間発表会（M1の皆さん、お疲れ様でした!）' },
+    { date: '2026.11.26', title: '志茂さんの筆頭論文がJ. Mater. Chem. Aに掲載' },
+    { date: '2026.11.24-26', title: '第67回電池討論会@パシフィコ横浜に実行委員・座長として参加' }
   ] : [
-    { date: '2026.11.19', title: 'D3 student Zhu\'s first-author paper accepted in Electrochemistry' },
-    { date: '2026.11.14-16', title: 'Attended JST PRESTO "Materials Innovation through Understanding and Control of Fluctuations" Area Meeting @ Tokyo' },
-    { date: '2026.11.10', title: 'Attended NIMS Awards' },
-    { date: '2026.11.06-08', title: 'Attended Battery Forum @ Seoul National University' },
-    { date: '2026.11.06', title: 'First-author paper by M2 student Itakura published in Electrochemistry (Editor\'s Choice)' }
+    { date: '2026.12.10', title: 'First-author paper by M2 student Itakura published in Solid State Ionics' },
+    { date: '2026.12.03-04', title: 'Gave a talk at the Hydrogenomics Alliance Autumn Meeting @ Amagasaki' },
+    { date: '2026.11.30', title: "Master's interim presentations (great work, M1 students!)" },
+    { date: '2026.11.26', title: "Shimo's first-author paper published in J. Mater. Chem. A" },
+    { date: '2026.11.24-26', title: '67th Battery Symposium in Japan @ Pacifico Yokohama (organizing committee, session chair)' }
   ]
 
   const profileRows = ja ? [
